@@ -26,6 +26,8 @@
     <string name="disable_verification_agent_summary">π.χ. Google Play Protect</string>
     <string name="disable_developer_verification">Απενεργοποίηση επαλήθευσης προγραμματιστή Android</string>
     <string name="disable_developer_verification_summary">Παράλειψη της επαλήθευσης ταυτότητας προγραμματιστή κατά την εγκατάσταση.</string>
+    <string name="disable_hyperos_adb_install_restrictions">Απενεργοποίηση περιορισμών εγκατάστασης ADB του HyperOS</string>
+    <string name="disable_hyperos_adb_install_restrictions_summary">Παράλειψη των ελέγχων του HyperOS για την εγκατάσταση εφαρμογών μέσω ADB.</string>
     <string name="bypass_block">Παράκαμψη μπλοκ</string>
     <string name="bypass_block_summary">Παράκαμψη λίστας αποκλεισμού εγκατάστασης σε ορισμένες συσκευές, όπως το Nothing Phone.</string>
     <string name="module_description">Τροποποίηση υπηρεσίας διαχείρισης πακέτων</string>

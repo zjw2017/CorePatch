@@ -26,6 +26,8 @@
     <string name="disable_verification_agent_summary">Contoh: Proteksi Google Play</string>
     <string name="disable_developer_verification">Matikan Verifikasi Pengembang Android</string>
     <string name="disable_developer_verification_summary">Lewati verifikasi identitas pengembang saat pemasangan.</string>
+    <string name="disable_hyperos_adb_install_restrictions">Matikan pembatasan pemasangan ADB HyperOS</string>
+    <string name="disable_hyperos_adb_install_restrictions_summary">Lewati pemeriksaan HyperOS untuk pemasangan aplikasi melalui ADB.</string>
     <string name="bypass_block">Terobos blokiran</string>
     <string name="bypass_block_summary">Terobos daftar blokir dalam beberapa perangkat seperti Nothing Phone</string>
     <string name="module_description">Modifikasi layanan pengelola paket</string>

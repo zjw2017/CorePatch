@@ -24,6 +24,7 @@ object SettingsBackup {
         Config.BYPASS_SHARED_USER,
         Config.DISABLE_VERIFICATION_AGENT,
         Config.DISABLE_DEVELOPER_VERIFICATION,
+        Config.DISABLE_HYPEROS_ADB_INSTALL_RESTRICTIONS,
         Config.BYPASS_BLOCK,
     )
 

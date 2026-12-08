@@ -26,6 +26,8 @@
     <string name="disable_verification_agent_summary">örn. Google Play Koruması</string>
     <string name="disable_developer_verification">Android Geliştirici Doğrulamasını Devre Dışı Bırak</string>
     <string name="disable_developer_verification_summary">Kurulum sırasında geliştirici kimliği doğrulamasını atlar.</string>
+    <string name="disable_hyperos_adb_install_restrictions">HyperOS ADB Kurulum Kısıtlamalarını Devre Dışı Bırak</string>
+    <string name="disable_hyperos_adb_install_restrictions_summary">ADB aracılığıyla uygulama kurulumunda HyperOS kontrollerini atlar.</string>
     <string name="bypass_block">Engeli atla</string>
     <string name="bypass_block_summary">Nothing Phone gibi bazı cihazlardaki engelleme listesini atlar.</string>
     <string name="module_description">Paket Yöneticisi Hizmeti değişikliği</string>

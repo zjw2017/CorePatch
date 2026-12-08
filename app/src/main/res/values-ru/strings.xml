@@ -28,6 +28,8 @@
     <string name="disable_verification_agent_summary">например, Google Play Protection</string>
     <string name="disable_developer_verification">Отключить проверку разработчика Android</string>
     <string name="disable_developer_verification_summary">Пропуск проверки личности разработчика при установке.</string>
+    <string name="disable_hyperos_adb_install_restrictions">Отключить ограничения установки через ADB в HyperOS</string>
+    <string name="disable_hyperos_adb_install_restrictions_summary">Пропуск проверок HyperOS при установке приложений через ADB.</string>
     <string name="bypass_block">Обойти блокировку</string>
     <string name="bypass_block_summary">Обойти список блокировок на некоторых устройствах, например Nothing Phone</string>
     <string name="module_description">Модификация службы управления пакетами</string>

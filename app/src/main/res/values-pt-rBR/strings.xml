@@ -26,6 +26,8 @@
     <string name="disable_verification_agent_summary">Ex.: Google Play Protect</string>
     <string name="disable_developer_verification">Desativar verificação de desenvolvedor do Android</string>
     <string name="disable_developer_verification_summary">Ignora a verificação da identidade do desenvolvedor durante a instalação.</string>
+    <string name="disable_hyperos_adb_install_restrictions">Desativar restrições de instalação via ADB do HyperOS</string>
+    <string name="disable_hyperos_adb_install_restrictions_summary">Ignora as verificações do HyperOS para instalação de apps via ADB.</string>
     <string name="bypass_block">Ignorar bloqueio</string>
     <string name="bypass_block_summary">Ignore a lista de bloqueio em alguns dispositivos, como o Nothing Phone.</string>
     <string name="module_description">Modificação do serviço gerenciador de pacotes</string>

@@ -163,6 +163,11 @@ private fun installSwitchItems(): List<SwitchData> = listOf(
         Config.DISABLE_DEVELOPER_VERIFICATION
     ),
     SwitchData(
+        stringResource(R.string.disable_hyperos_adb_install_restrictions),
+        stringResource(R.string.disable_hyperos_adb_install_restrictions_summary),
+        Config.DISABLE_HYPEROS_ADB_INSTALL_RESTRICTIONS
+    ),
+    SwitchData(
         stringResource(R.string.bypass_block),
         stringResource(R.string.bypass_block_summary),
         Config.BYPASS_BLOCK

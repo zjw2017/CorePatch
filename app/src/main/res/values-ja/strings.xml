@@ -26,6 +26,8 @@
     <string name="disable_verification_agent_summary">例: Google Play プロテクション</string>
     <string name="disable_developer_verification">Android 開発者認証を無効化</string>
     <string name="disable_developer_verification_summary">インストール時の開発者本人確認をスキップします。</string>
+    <string name="disable_hyperos_adb_install_restrictions">HyperOS の ADB インストール制限を無効化</string>
+    <string name="disable_hyperos_adb_install_restrictions_summary">ADB 経由のアプリインストールに対する HyperOS のチェックをスキップします。</string>
     <string name="bypass_block">ブロックをバイパスする</string>
     <string name="bypass_block_summary">Nothing Phone などの一部のデバイスのブロックリストをバイパスします。</string>
     <string name="module_description">パッケージ管理サービスの変更</string>
